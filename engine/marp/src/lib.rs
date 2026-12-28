@@ -360,6 +360,7 @@ pub fn classify_with(q: &str, send: impl FnOnce(&str, &str) -> Result<String>) -
     }
     let prompt = include_str!("prompt.txt")
         .trim_end()
+        .replace("\r\n", "\n")
         .replace("{domains}", &LABELS.join(", "))
         .replace("{query}", &q.chars().take(300).collect::<String>());
     let answer = send(&prompt, &grammar())?.trim().to_ascii_lowercase();
