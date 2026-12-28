@@ -1,0 +1,76 @@
+{
+  "version": 4,
+  "nodes": {
+    "gravity": {
+      "node_id": "gravity",
+      "hierarchies": [
+        "ASTROPHYSICS.LAB"
+      ],
+      "node_type": "AXIOM",
+      "confidence": 1,
+      "content": "Mars gravity reference 3.72 m/s². Gravedad de Marte 3,72 m/s².",
+      "tags": [
+        "gravity"
+      ],
+      "source": "synthetic-lab"
+    },
+    "water": {
+      "node_id": "water",
+      "hierarchies": [
+        "CHEMISTRY.LAB"
+      ],
+      "node_type": "AXIOM",
+      "confidence": 1,
+      "content": "Water boils at 100 °C at 1 atm. El agua hierve a 100 °C a 1 atm.",
+      "tags": [
+        "water"
+      ],
+      "source": "synthetic-lab"
+    },
+    "sum": {
+      "node_id": "sum",
+      "hierarchies": [
+        "MATHEMATICS.LAB"
+      ],
+      "node_type": "AXIOM",
+      "confidence": 1,
+      "content": "For this lab the sum of 19 and 23 is 42. La suma de 19 y 23 es 42.",
+      "tags": [
+        "sum"
+      ],
+      "source": "synthetic-lab"
+    },
+    "energy": {
+      "node_id": "energy",
+      "hierarchies": [
+        "PHYSICS.LAB"
+      ],
+      "node_type": "AXIOM",
+      "confidence": 1,
+      "content": "The energy reference tag for this lab is VELA. La etiqueta de energía de este laboratorio es VELA.",
+      "tags": [
+        "energy"
+      ],
+      "source": "synthetic-lab"
+    },
+    "excluded": {
+      "node_id": "excluded",
+      "hierarchies": [
+        "PHYSICS.OTHER"
+      ],
+      "node_type": "AXIOM",
+      "confidence": 1,
+      "content": "The energy reference tag for this lab is WRONG_BRANCH. Etiqueta de energía ajena.",
+      "tags": [],
+      "source": "negative-control"
+    }
+  },
+  "axiom_ids": [
+    "gravity",
+    "water",
+    "sum",
+    "energy",
+    "excluded"
+  ],
+  "edges": []
+}

@@ -1,0 +1,292 @@
+[
+  {
+    "lang": "en",
+    "text": "How does an integral work?",
+    "expected": "math"
+  },
+  {
+    "lang": "es",
+    "text": "¿Cómo funciona una integral?",
+    "expected": "math"
+  },
+  {
+    "lang": "en",
+    "text": "Explain the Pythagorean theorem",
+    "expected": "math"
+  },
+  {
+    "lang": "es",
+    "text": "Explica el teorema de Pitágoras",
+    "expected": "math"
+  },
+  {
+    "lang": "en",
+    "text": "Calculate 7 + 5",
+    "expected": "math"
+  },
+  {
+    "lang": "es",
+    "text": "Calcula 7 + 5",
+    "expected": "math"
+  },
+  {
+    "lang": "en",
+    "text": "Review this Rust function",
+    "expected": "code"
+  },
+  {
+    "lang": "es",
+    "text": "Revisa esta función de Rust",
+    "expected": "code"
+  },
+  {
+    "lang": "en",
+    "text": "Design a database transaction",
+    "expected": "code"
+  },
+  {
+    "lang": "es",
+    "text": "Diseña una transacción de base de datos",
+    "expected": "code"
+  },
+  {
+    "lang": "en",
+    "text": "What is a programming algorithm?",
+    "expected": "code"
+  },
+  {
+    "lang": "es",
+    "text": "¿Qué es un algoritmo de programación?",
+    "expected": "code"
+  },
+  {
+    "lang": "en",
+    "text": "Surface gravity on Mars",
+    "expected": "science"
+  },
+  {
+    "lang": "es",
+    "text": "Gravedad superficial en Marte",
+    "expected": "science"
+  },
+  {
+    "lang": "en",
+    "text": "At what temperature does water boil?",
+    "expected": "science"
+  },
+  {
+    "lang": "es",
+    "text": "¿A qué temperatura hierve el agua?",
+    "expected": "science"
+  },
+  {
+    "lang": "en",
+    "text": "Conservation of energy",
+    "expected": "science"
+  },
+  {
+    "lang": "es",
+    "text": "Conservación de la energía",
+    "expected": "science"
+  },
+  {
+    "lang": "en",
+    "text": "Describe a CMOS camera sensor",
+    "expected": "engineering"
+  },
+  {
+    "lang": "es",
+    "text": "Describe un sensor CMOS de cámara",
+    "expected": "engineering"
+  },
+  {
+    "lang": "en",
+    "text": "Explain mechanical engineering",
+    "expected": "engineering"
+  },
+  {
+    "lang": "es",
+    "text": "Explica ingeniería mecánica",
+    "expected": "engineering"
+  },
+  {
+    "lang": "en",
+    "text": "Translate this paragraph",
+    "expected": "language"
+  },
+  {
+    "lang": "es",
+    "text": "Traduce este párrafo",
+    "expected": "language"
+  },
+  {
+    "lang": "en",
+    "text": "Correct this grammar",
+    "expected": "language"
+  },
+  {
+    "lang": "es",
+    "text": "Corrige la gramática",
+    "expected": "language"
+  },
+  {
+    "lang": "en",
+    "text": "Explain a contract clause",
+    "expected": "law"
+  },
+  {
+    "lang": "es",
+    "text": "Explica una cláusula del contrato",
+    "expected": "law"
+  },
+  {
+    "lang": "en",
+    "text": "Describe a court hearing",
+    "expected": "law"
+  },
+  {
+    "lang": "es",
+    "text": "Describe una audiencia judicial",
+    "expected": "law"
+  },
+  {
+    "lang": "en",
+    "text": "Explain a medical diagnosis",
+    "expected": "medical"
+  },
+  {
+    "lang": "es",
+    "text": "Explica un diagnóstico médico",
+    "expected": "medical"
+  },
+  {
+    "lang": "en",
+    "text": "Define the word symptom",
+    "expected": "medical"
+  },
+  {
+    "lang": "es",
+    "text": "Define la palabra síntoma",
+    "expected": "medical"
+  },
+  {
+    "lang": "en",
+    "text": "Describe a market strategy",
+    "expected": "business"
+  },
+  {
+    "lang": "es",
+    "text": "Describe una estrategia de mercado",
+    "expected": "business"
+  },
+  {
+    "lang": "en",
+    "text": "What is revenue?",
+    "expected": "business"
+  },
+  {
+    "lang": "es",
+    "text": "¿Qué son los ingresos?",
+    "expected": "business"
+  },
+  {
+    "lang": "en",
+    "text": "Discuss ethics",
+    "expected": "philosophy"
+  },
+  {
+    "lang": "es",
+    "text": "Habla de ética",
+    "expected": "philosophy"
+  },
+  {
+    "lang": "en",
+    "text": "Explain epistemology",
+    "expected": "philosophy"
+  },
+  {
+    "lang": "es",
+    "text": "Explica epistemología",
+    "expected": "philosophy"
+  },
+  {
+    "lang": "en",
+    "text": "Create an RPG game",
+    "expected": "gaming"
+  },
+  {
+    "lang": "es",
+    "text": "Crea un juego RPG",
+    "expected": "gaming"
+  },
+  {
+    "lang": "en",
+    "text": "Explain video game controls",
+    "expected": "gaming"
+  },
+  {
+    "lang": "es",
+    "text": "Explica los controles de un videojuego",
+    "expected": "gaming"
+  },
+  {
+    "lang": "en",
+    "text": "Remember this preference",
+    "expected": "memory"
+  },
+  {
+    "lang": "es",
+    "text": "Recuerda esta preferencia",
+    "expected": "memory"
+  },
+  {
+    "lang": "en",
+    "text": "Find my saved memory",
+    "expected": "memory"
+  },
+  {
+    "lang": "es",
+    "text": "Busca mi memoria guardada",
+    "expected": "memory"
+  },
+  {
+    "lang": "en",
+    "text": "Hello there",
+    "expected": "-"
+  },
+  {
+    "lang": "es",
+    "text": "Hola",
+    "expected": "-"
+  },
+  {
+    "lang": "en",
+    "text": "Rust and gravity",
+    "expected": "-"
+  },
+  {
+    "lang": "es",
+    "text": "Rust y gravedad",
+    "expected": "-"
+  },
+  {
+    "lang": "en",
+    "text": "Contract and calculus",
+    "expected": "-"
+  },
+  {
+    "lang": "es",
+    "text": "Contrato y cálculo",
+    "expected": "-"
+  },
+  {
+    "lang": "en",
+    "text": "Just another topic",
+    "expected": "-"
+  },
+  {
+    "lang": "es",
+    "text": "Un tema más",
+    "expected": "-"
+  }
+]

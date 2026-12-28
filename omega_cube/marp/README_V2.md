@@ -1,3 +1,7 @@
+> **Python archive** · The [Rust 0.4.0 guide](../../docs/ECOSYSTEM.md) describes current behavior. The implemented lineage decay is 0.7, with a minimum saturation of 0.24.
+>
+> **Archivo de Python** · La [guía de Rust 0.4.0](../../docs/ECOSISTEMA.md) describe el comportamiento actual. La implementación usa decaimiento 0,7 y saturación mínima 0,24.
+
 # MARP v2 — Router Único (consolidación P1.6)
 
 **Un solo clasificador**: `marp/gpu_router.py` (`QwenGPURouter`). Todo lo demás

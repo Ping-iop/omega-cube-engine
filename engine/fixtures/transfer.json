@@ -1,0 +1,262 @@
+[
+  {
+    "expected": "math",
+    "text": "Differentiate x squared.",
+    "lang": "en"
+  },
+  {
+    "expected": "math",
+    "text": "Deriva x al cuadrado.",
+    "lang": "es"
+  },
+  {
+    "expected": "math",
+    "text": "Find the rank of this matrix.",
+    "lang": "en"
+  },
+  {
+    "expected": "math",
+    "text": "Calcula el rango de esta matriz.",
+    "lang": "es"
+  },
+  {
+    "expected": "code",
+    "text": "Why did the compiler reject my borrow?",
+    "lang": "en"
+  },
+  {
+    "expected": "code",
+    "text": "¿Por qué el compilador rechazó mi préstamo?",
+    "lang": "es"
+  },
+  {
+    "expected": "code",
+    "text": "Reduce the latency of an SQL join",
+    "lang": "en"
+  },
+  {
+    "expected": "code",
+    "text": "Optimiza una consulta SQL",
+    "lang": "es"
+  },
+  {
+    "expected": "science",
+    "text": "How does light bend in a prism?",
+    "lang": "en"
+  },
+  {
+    "expected": "science",
+    "text": "¿Por qué se desvía la luz en un prisma?",
+    "lang": "es"
+  },
+  {
+    "expected": "science",
+    "text": "What carries genetic information in DNA?",
+    "lang": "en"
+  },
+  {
+    "expected": "science",
+    "text": "¿Qué parte del ADN contiene información genética?",
+    "lang": "es"
+  },
+  {
+    "expected": "engineering",
+    "text": "Size a beam for a bridge.",
+    "lang": "en"
+  },
+  {
+    "expected": "engineering",
+    "text": "Dimensiona una viga para un puente.",
+    "lang": "es"
+  },
+  {
+    "expected": "engineering",
+    "text": "How do I measure voltage across this circuit?",
+    "lang": "en"
+  },
+  {
+    "expected": "engineering",
+    "text": "¿Cómo mido el voltaje del circuito?",
+    "lang": "es"
+  },
+  {
+    "expected": "language",
+    "text": "Can you translate a line into French?",
+    "lang": "en"
+  },
+  {
+    "expected": "language",
+    "text": "¿Puedes traducir una línea al francés?",
+    "lang": "es"
+  },
+  {
+    "expected": "language",
+    "text": "Rewrite the paragraph in a formal tone.",
+    "lang": "en"
+  },
+  {
+    "expected": "language",
+    "text": "Reescribe el párrafo con tono formal.",
+    "lang": "es"
+  },
+  {
+    "expected": "law",
+    "text": "How does a patent expire?",
+    "lang": "en"
+  },
+  {
+    "expected": "law",
+    "text": "¿Cuándo vence una patente?",
+    "lang": "es"
+  },
+  {
+    "expected": "law",
+    "text": "Explain a tenant's rights.",
+    "lang": "en"
+  },
+  {
+    "expected": "law",
+    "text": "Explica los derechos de un arrendatario.",
+    "lang": "es"
+  },
+  {
+    "expected": "medical",
+    "text": "Define a symptom in plain terms.",
+    "lang": "en"
+  },
+  {
+    "expected": "medical",
+    "text": "Define síntoma en palabras sencillas.",
+    "lang": "es"
+  },
+  {
+    "expected": "medical",
+    "text": "What does a pediatrician study?",
+    "lang": "en"
+  },
+  {
+    "expected": "medical",
+    "text": "¿Qué estudia un pediatra?",
+    "lang": "es"
+  },
+  {
+    "expected": "business",
+    "text": "What's the gross margin?",
+    "lang": "en"
+  },
+  {
+    "expected": "business",
+    "text": "¿Qué es el margen bruto?",
+    "lang": "es"
+  },
+  {
+    "expected": "business",
+    "text": "Distinguish profit from revenue.",
+    "lang": "en"
+  },
+  {
+    "expected": "business",
+    "text": "Distingue ganancia de ingresos.",
+    "lang": "es"
+  },
+  {
+    "expected": "philosophy",
+    "text": "Discuss free will and determinism",
+    "lang": "en"
+  },
+  {
+    "expected": "philosophy",
+    "text": "Explica el libre albedrío y el determinismo",
+    "lang": "es"
+  },
+  {
+    "expected": "philosophy",
+    "text": "Explain the ethics of consent",
+    "lang": "en"
+  },
+  {
+    "expected": "philosophy",
+    "text": "Explica la ética del consentimiento",
+    "lang": "es"
+  },
+  {
+    "expected": "gaming",
+    "text": "Plan a campaign for RPG players.",
+    "lang": "en"
+  },
+  {
+    "expected": "gaming",
+    "text": "Prepara una campaña para jugadores de RPG.",
+    "lang": "es"
+  },
+  {
+    "expected": "gaming",
+    "text": "Balance the boss fight.",
+    "lang": "en"
+  },
+  {
+    "expected": "gaming",
+    "text": "Equilibra la pelea contra el jefe final.",
+    "lang": "es"
+  },
+  {
+    "expected": "memory",
+    "text": "Recall my preference for dark mode",
+    "lang": "en"
+  },
+  {
+    "expected": "memory",
+    "text": "Recuerda mi preferencia por modo oscuro",
+    "lang": "es"
+  },
+  {
+    "expected": "memory",
+    "text": "What did we agree last week?",
+    "lang": "en"
+  },
+  {
+    "expected": "memory",
+    "text": "¿Qué acordamos la semana pasada?",
+    "lang": "es"
+  },
+  {
+    "expected": "-",
+    "text": "Good morning",
+    "lang": "en"
+  },
+  {
+    "expected": "-",
+    "text": "Buenos días",
+    "lang": "es"
+  },
+  {
+    "expected": "-",
+    "text": "Compare Rust and calculus",
+    "lang": "en"
+  },
+  {
+    "expected": "-",
+    "text": "Compara Rust y cálculo",
+    "lang": "es"
+  },
+  {
+    "expected": "-",
+    "text": "Tell me more about it",
+    "lang": "en"
+  },
+  {
+    "expected": "-",
+    "text": "Cuéntame más sobre eso",
+    "lang": "es"
+  },
+  {
+    "expected": "-",
+    "text": "Marketing and philosophy",
+    "lang": "en"
+  },
+  {
+    "expected": "-",
+    "text": "Marketing y filosofía",
+    "lang": "es"
+  }
+]

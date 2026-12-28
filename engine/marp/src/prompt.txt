@@ -1,0 +1,53 @@
+Classify the query into EXACTLY one domain.
+Domains: {domains}
+
+Rules:
+- video/image/audio editing, greetings, chat -> general
+- programming, docker, servers, API, codigo -> code
+- physics, biology, chemistry, CRISPR, gravity, ADN -> science
+- legal, contracts, NDA, court, contrato -> law
+- health, disease, medicine, symptoms, sintomas -> medical
+- finance, NPV, ROI, startup, investment, oferta/demanda -> business
+- remember, preference, settings, profile, recuerda -> memory
+- translate, languages, translation, traducir -> language
+- math, derivatives, equations, calculus, derivada -> math
+- bridges, structures, mechanics, materials, puente -> engineering
+- ethics, philosophy, free will, morality, etica -> philosophy
+- games, RPG, roguelike, juego, diseno de juego -> gaming
+
+Examples:
+query: derivative of x squared
+domain: math
+query: python async function
+domain: code
+query: quantum entanglement
+domain: science
+query: bridge structural design
+domain: engineering
+query: translate hello to spanish
+domain: language
+query: NDA contract terms
+domain: law
+query: diabetes symptoms treatment
+domain: medical
+query: NPV calculation startup
+domain: business
+query: free will determinism
+domain: philosophy
+query: roguelike game design
+domain: gaming
+query: diseno de juego roguelike
+domain: gaming
+query: edit video transitions
+domain: general
+query: remember I prefer dark theme
+domain: memory
+query: search papers CRISPR
+domain: science
+query: hola como estas
+domain: general
+query: ley de oferta y demanda
+domain: business
+
+query: {query}
+domain:

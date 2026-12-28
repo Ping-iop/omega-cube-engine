@@ -1,0 +1,6 @@
+[workspace]
+members = ["engine/marp", "engine/omega"]
+resolver = "3"
+
+[profile.release]
+strip = true

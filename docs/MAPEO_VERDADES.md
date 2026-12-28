@@ -1,3 +1,7 @@
+> **Python archive** · The [Rust 0.4.0 guide](ECOSYSTEM.md) describes current behavior. The implemented lineage decay is 0.7, with a minimum saturation of 0.24.
+>
+> **Archivo de Python** · La [guía de Rust 0.4.0](ECOSISTEMA.md) describe el comportamiento actual. La implementación usa decaimiento 0,7 y saturación mínima 0,24.
+
 # MAPEO OFICIAL: Capas de certeza del protocolo ↔ estructuras del motor
 
 > Fuente de verdad de la correspondencia entre el **Axioma-Omega Protocol**

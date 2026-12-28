@@ -1,0 +1,28 @@
+[
+  {
+    "name": "science-local",
+    "domains": [
+      "science"
+    ],
+    "mode": "wrapper",
+    "enabled": true,
+    "cost_mib": 768,
+    "priority": 1,
+    "capabilities": [
+      "text"
+    ]
+  },
+  {
+    "name": "math-local",
+    "domains": [
+      "math"
+    ],
+    "mode": "native",
+    "enabled": true,
+    "cost_mib": 512,
+    "priority": 2,
+    "capabilities": [
+      "text"
+    ]
+  }
+]
